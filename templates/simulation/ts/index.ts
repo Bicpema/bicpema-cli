@@ -2,8 +2,8 @@
 
 import p5 from "p5";
 import "../../../css/tailwind.css";
-import { BicpemaCanvasController } from "../../../js/bicpema-canvas-controller.js";
-import { hideLoadingSpinner } from "../../../js/bicpema-loading-spinner.js";
+import { BicpemaCanvasController } from "../../../ts/bicpema-canvas-controller.js";
+import { hideLoadingSpinner } from "../../../ts/bicpema-loading-spinner.js";
 import {
   settingInit,
   elementSelectInit,
@@ -17,7 +17,7 @@ const sketch = (p: p5) => {
 
   p.setup = async () => {
     // 画像・フォント等の非同期読み込みが必要な場合はここでawaitする。
-    // フォントは ../../../js/bicpema-font.js の loadFontFromUrl() で読み込む。
+    // フォントは ../../../ts/bicpema-font.js の loadFontFromUrl() で読み込む。
     // const font = await loadFontFromUrl(p, "...");
     canvasController.fullScreen(p);
     settingInit(p);
