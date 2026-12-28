@@ -1,0 +1,43 @@
+---
+name: npmへの公開
+
+"on":
+  push:
+    tags:
+      - "v*.*.*"
+      - "v*.*.*-Beta*"
+
+jobs:
+  publish:
+    # npmのTrusted Publishingはパッケージの初回公開後に設定できるため、設定が済むまで実行しない
+    if: vars.NPM_PUBLISH_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      # npmのTrusted Publishing（OIDC）のため
+      id-token: write
+    steps:
+      - name: リポジトリのチェックアウト
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Node.jsのセットアップと依存パッケージのインストール
+        uses: ./.github/actions/setup-node-deps
+        with:
+          # 公開する成果物のキャッシュ汚染を避ける
+          cache: "false"
+
+      - name: タグとpackage.jsonのバージョンの一致を確認
+        run: test "v$(node -p "require('./package.json').version")" = "${GITHUB_REF_NAME}"
+
+      - name: 単体テスト
+        run: npm test
+
+      - name: npmへの公開
+        run: |
+          if [[ "${GITHUB_REF_NAME}" == *Beta* ]]; then
+            npm publish --tag beta
+          else
+            npm publish
+          fi

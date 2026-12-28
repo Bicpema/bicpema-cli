@@ -13,7 +13,7 @@ import {
   renderTemplate,
   validateDirName,
   validateTitle
-} from "../../scripts/_lib/newSimulation.js";
+} from "../src/newSimulation.js";
 
 /** @type {string} */
 let workDir;

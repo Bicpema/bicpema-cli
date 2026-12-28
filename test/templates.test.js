@@ -3,7 +3,7 @@ import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 
 const indexTs = readFileSync(
-  resolve("vite/_templates/simulation/ts/index.ts"),
+  resolve("templates/simulation/ts/index.ts"),
   "utf-8"
 );
 
