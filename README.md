@@ -7,7 +7,7 @@
 npmのgit依存として、タグを指定してインストールします。
 
 ```bash
-npm install --save-dev github:Bicpema/bicpema-cli#v0.2.0
+npm install --save-dev github:Bicpema/bicpema-cli#v0.2.1
 ```
 
 ## 使い方
