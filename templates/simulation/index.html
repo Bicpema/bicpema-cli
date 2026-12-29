@@ -27,16 +27,13 @@
         </div> -->
 
       <!--
-        左下の再生操作エリア（必要に応じてコメントアウトを外して利用してください）。
+        左下の再生操作ボタン（必要に応じてコメントアウトを外して利用してください）。
+        modeは toggle（省略時。#resetButtonと#playPauseButton）、
+        start-stop（#resetButton・#startButton・#stopButton）、reset（#resetButtonのみ）です。
         ts/init.tsで @bicpema/lib/ui/play-controls.js の
-        bindToggleControls()（開始/一時停止トグル）または
-        bindStartStopControls()（開始・一時停止ボタンが別々のパターン）を使って
-        イベント登録とaria-labelの付与を行ってください。
-      <div class="absolute bottom-0 left-0 m-3 flex gap-2">
-        <button type="button" class="cursor-pointer rounded bg-neutral-600 px-3 py-1.5 text-white hover:bg-neutral-500" id="playPauseButton">開始</button>
-        <button type="button" class="cursor-pointer rounded bg-red-600 px-3 py-1.5 text-white hover:bg-red-500" id="resetButton">リセット</button>
-      </div>
+        bindToggleControls()・bindStartStopControls()・bindResetControl() を使ってイベントを登録してください。
       -->
+      <!-- <bicpema-play-controls></bicpema-play-controls> -->
 
       <!-- 右上設定ボタン（必要に応じてコメントアウトを外して利用してください。開閉はts/init.tsのinitModal()で行います） -->
       <!-- <bicpema-settings-button></bicpema-settings-button> -->
@@ -48,11 +45,12 @@
     <!--
       設定モーダル（必要に応じてコメントアウトを外して利用してください。開閉はts/init.tsのinitModal()で行います）。
       タグの中身が設定項目としてモーダルの外枠（見出し・閉じるボタン）に差し込まれます。
-      入力欄・ラベルには form-control / form-label を利用してください。
+      入力欄には form-control / form-range / form-check、ラベルには form-label を利用してください。
+      色などのデザインは node_modules/@bicpema/lib/DESIGN.md を参照してください。
     <bicpema-settings-modal>
       <div class="mb-3">
         <label for="exampleInput" class="form-label">項目名</label>
-        <input type="range" class="form-control" id="exampleInput" />
+        <input type="range" class="form-range" id="exampleInput" />
       </div>
     </bicpema-settings-modal>
     -->
