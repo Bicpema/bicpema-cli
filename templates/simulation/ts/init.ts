@@ -2,9 +2,10 @@
 
 import type p5 from "p5";
 import { initModal } from "@bicpema/lib/ui/modal.js";
-// 再生・一時停止・リセットボタンを使う場合は、以下から必要な関数をimportして
+// <bicpema-play-controls>を使う場合は、以下から必要な関数をimportして
 // elementSelectInit()内でイベント登録・aria-labelの付与を行ってください。
-// import { bindToggleControls, bindStartStopControls } from "@bicpema/lib/ui/play-controls.js";
+// セレクタは #resetButton・#playPauseButton・#startButton・#stopButton です。
+// import { bindToggleControls, bindStartStopControls, bindResetControl } from "@bicpema/lib/ui/play-controls.js";
 
 /** シミュレーションのフレームレートを設定します。*/
 export const FPS = 60;
