@@ -2,6 +2,6 @@
   "$schema": "https://raw.githubusercontent.com/streetsidesoftware/cspell/main/cspell.schema.json",
   "version": "0.2",
   "language": "en",
-  "words": ["Bicpema", "worktrees", "zizmor"],
+  "words": ["ohiaeni", "Bicpema", "worktrees", "zizmor"],
   "ignorePaths": ["**/node_modules/**", "package-lock.json", "test/**"]
 }
