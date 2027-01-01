@@ -1,6 +1,6 @@
 {
   "name": "@bicpema/cli",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "description": "Bicpemaのシミュレーション開発を支援するCLI（雛形の生成）",
   "license": "MIT",
   "type": "module",
