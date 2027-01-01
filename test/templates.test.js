@@ -22,4 +22,9 @@ describe("シミュレーションのひな形（ts/index.ts）", () => {
     expect(indexTs).toContain("drawArrowWithLabel(");
     expect(indexTs).toContain("new ComponentGroup(");
   });
+
+  it("p5.js v2で廃止されたpreloadを使っていない", () => {
+    expect(indexTs).not.toContain("preload");
+    expect(indexTs).toContain("await p.loadImage(");
+  });
 });

@@ -13,8 +13,6 @@ updates:
     ignore:
       - dependency-name: "p5"
         update-types: ["version-update:semver-major"]
-      - dependency-name: "@types/p5"
-        update-types: ["version-update:semver-major"]
   - package-ecosystem: "github-actions"
     directories:
       - "/.github/workflows"
