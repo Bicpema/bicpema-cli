@@ -31,13 +31,11 @@ const sketch = (p: p5) => {
   const components = new ComponentGroup(() => false);
   components.add(demoArrow);
 
-  // /** 画像などの素材を読み込む。 */
-  // p.preload = () => {
-  //   image = p.loadImage("...");
-  // };
-
   /** キャンバスを生成し、初期設定を行う。 */
   p.setup = () => {
+    // 画像などの素材を使う場合は、p.setup を async () => { ... } に変えて、ここで読み込む。
+    // image = await p.loadImage("...");
+
     canvasController.createCanvas(p);
     settingInit(p);
     elementSelectInit(p);
