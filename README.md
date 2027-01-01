@@ -35,7 +35,7 @@ npx bicpema new doppler --title ドップラー効果
 
 `templates/simulation/` を生成先にコピーします。雛形は次の構成を利用側に要求します。
 
-- [`@bicpema/lib`](https://github.com/Bicpema/bicpema-lib) （v0.6.0以降）と `p5`（v2系）がインストールされていること
+- [`@bicpema/lib`](https://github.com/Bicpema/bicpema-lib)（v0.6.0以降）と `p5`（v2系）がインストールされていること
 - 生成先の1つ上の階層に `css/tailwind.css` があること（`vite/css/tailwind.css`）
 - `<bicpema-*>` タグを展開する `@bicpema/lib/vite-plugin` をViteに設定していること
 
